@@ -1,0 +1,4 @@
+/home/amt-06/forNewEnvironment/build/CMakeFiles/forNewEnvironment.dir
+/home/amt-06/forNewEnvironment/build/CMakeFiles/edit_cache.dir
+/home/amt-06/forNewEnvironment/build/CMakeFiles/rebuild_cache.dir
+/home/amt-06/forNewEnvironment/build/CMakeFiles/forNewEnvironment_autogen.dir

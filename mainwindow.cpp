@@ -1,0 +1,32 @@
+#include "mainwindow.h"
+#include "ui_mainwindow.h"
+
+MainWindow::MainWindow(QWidget *parent)
+    : QMainWindow(parent)
+    , ui(new Ui::MainWindow)
+{
+    ui->setupUi(this);
+}
+
+MainWindow::~MainWindow()
+{
+    delete ui;
+}
+
+void MainWindow::on_pushButton_clicked()
+{
+    this->setStyleSheet("background-color: rgb(192, 28, 40);");
+}
+
+
+void MainWindow::on_pushButton_2_clicked()
+{
+    this->setStyleSheet("background-color: rgb(26, 95, 180);");
+}
+
+
+void MainWindow::on_pushButton_3_clicked()
+{
+    this->setStyleSheet("background-color: rgb(255, 255, 255);");
+}
+
